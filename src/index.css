@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 33% 95%;
+    --foreground: 0 0% 7%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 7%;
+    --popover: 40 33% 95%;
+    --popover-foreground: 0 0% 7%;
+    --primary: 0 0% 7%;
+    --primary-foreground: 40 33% 95%;
+    --secondary: 34 29% 83%;
+    --secondary-foreground: 0 0% 7%;
+    --muted: 34 29% 83%;
+    --muted-foreground: 0 0% 54%;
+    --accent: 0 47% 43%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 7% / 0.08;
+    --input: 0 0% 7% / 0.08;
+    --ring: 0 47% 43%;
+    --radius: 0px;
+
+    --color-bg-primary: #F7F3EC;
+    --color-bg-dark: #111111;
+    --color-text-primary: #111111;
+    --color-text-secondary: #2A2A2A;
+    --color-text-muted: #8A8A8A;
+    --color-accent: #A23A3A;
+    --color-accent-dark: #8B3030;
+    --color-cream: #E5D8C3;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--color-bg-primary);
+    color: var(--color-text-primary);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Space Grotesk', sans-serif;
+  }
+}
+
+@layer components {
+  .scroll-reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.7s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+                transform 0.7s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  }
+
+  .scroll-reveal.revealed {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .scroll-reveal-delay-1 { transition-delay: 0.08s; }
+  .scroll-reveal-delay-2 { transition-delay: 0.16s; }
+  .scroll-reveal-delay-3 { transition-delay: 0.24s; }
+  .scroll-reveal-delay-4 { transition-delay: 0.32s; }
+  .scroll-reveal-delay-5 { transition-delay: 0.40s; }
+  .scroll-reveal-delay-6 { transition-delay: 0.48s; }
+  .scroll-reveal-delay-7 { transition-delay: 0.56s; }
+  .scroll-reveal-delay-8 { transition-delay: 0.64s; }
+  .scroll-reveal-delay-9 { transition-delay: 0.72s; }
+  .scroll-reveal-delay-10 { transition-delay: 0.80s; }
+  .scroll-reveal-delay-11 { transition-delay: 0.88s; }
+  .scroll-reveal-delay-12 { transition-delay: 0.96s; }
+}
